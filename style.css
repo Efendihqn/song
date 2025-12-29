@@ -1,0 +1,29 @@
+body {
+  background: linear-gradient(to left,white,gray,black);
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px
+}
+
+button {
+  border-radius: 10px;
+  background: gray;
+  box-shadow: 0 0 15px #349, 0 0 15px cyan, 0 0 15px blue;
+  width: 120px;
+  height: 50px;
+  margin: 10px;
+  padding: 1px;
+  font-family: "rajdhani", Sans-Serif;
+  color: blue;
+  font-size: 20px;
+}
+
+img {
+  display: none;
+  width: 200px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px #349, 0 0 15px cyan, 0 0 15px lightblue;
+}
